@@ -175,7 +175,7 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
 .stop-name{font-weight:700;color:var(--ink);}
 .stop-addr{font-size:0.72rem;color:var(--ink-light);margin-top:0.1rem;word-break:break-word;}
 .cost-box{display:flex;flex-wrap:wrap;gap:0.6rem 1.5rem;background:var(--accent-light);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:0.8rem 1rem;margin:1.2rem 0;font-size:0.83rem;color:#1e40af;line-height:1.6;}
-.lightbox{position:fixed;inset:0;z-index:500;background:rgba(0,0,0,0.88);display:none;align-items:center;justify-content:center;padding:2rem;cursor:zoom-out;}
+.lightbox{position:fixed;inset:0;z-index:3000;background:rgba(0,0,0,0.88);display:none;align-items:center;justify-content:center;padding:2rem;cursor:zoom-out;}
 .lightbox.open{display:flex;}
 .lightbox img{max-width:100%;max-height:100%;border-radius:8px;}
 .lightbox .lb-empty{width:min(90vw,900px);aspect-ratio:4/3;background:#2a2d36;border-radius:8px;}
@@ -203,6 +203,14 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
 .hero-sub{font-size:0.9rem;color:rgba(255,255,255,0.75);max-width:none;line-height:1.5;}
 .hero-scroll{display:none;}
 @media(max-width:900px){.hero-wrap{height:320px;}.hero-content{padding:0 1.5rem;}.hero-title{font-size:1.4rem;}}
+/* MOBILE: map stays pinned at the top while reading */
+.map-col{z-index:10;}
+@media(max-width:900px){
+  .trip-layout{padding-top:0;}
+  .map-col{order:-1;position:sticky;top:63px;width:100%;margin:0 0 1rem;padding:0.6rem 0;background:var(--bg);z-index:150;}
+  #leaflet-map{height:220px;}
+  .map-day-info{display:none;}
+}
 .map-stop-tip{font-family:'DM Sans','Noto Sans TC',sans-serif;font-size:11px;font-weight:700;}
 .map-pin-wrap{background:none;border:none;}
 .map-pin{width:26px;height:26px;border-radius:50% 50% 50% 0;background:#ef4444;transform:rotate(-45deg);border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.35);margin:2px 0 0 2px;}
@@ -598,7 +606,6 @@ function focusStop(day, i, scroll = true) {
   map.flyTo([s.lat, s.lng], 14, { duration:0.8 });
   const li = document.querySelector('.stop-list li[data-day="' + day + '"][data-i="' + i + '"]');
   if (li) li.classList.add('focus');
-  if (scroll && window.innerWidth <= 900) document.getElementById('leaflet-map').scrollIntoView({ behavior:'smooth', block:'center' });
 }
 document.querySelectorAll('.stop-list li').forEach(li => {
   li.addEventListener('click', () => {
