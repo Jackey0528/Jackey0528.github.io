@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>公路旅遊：布里斯本到墨爾本 7 天 | Jackey</title>
-<meta name="description" content="從布里斯本一路開到墨爾本，7 天、2,000 公里的公路旅遊記錄。途經黃金海岸、拜倫灣、雪梨、坎培拉等地，沿途風景與故事。">
+<title>公路旅遊：卡布邱到墨爾本 7 天 | Jackey</title>
+<meta name="description" content="從卡布邱一路開到墨爾本，7 天的公路旅遊記錄。途經科夫港、紐卡斯爾、雪梨、坎培拉、沃東加，附詳細路線與費用。">
 <meta name="author" content="Jackey">
 <link rel="canonical" href="https://jackey0528.github.io/articles/journal-5/index.html">
 <meta property="og:type" content="article">
-<meta property="og:title" content="公路旅遊：布里斯本到墨爾本 7 天">
-<meta property="og:description" content="從布里斯本一路開到墨爾本，7 天、2,000 公里的公路旅遊記錄。">
+<meta property="og:title" content="公路旅遊：卡布邱到墨爾本 7 天">
+<meta property="og:description" content="從卡布邱一路開到墨爾本，7 天的公路旅遊記錄。">
 <meta property="og:url" content="https://jackey0528.github.io/articles/journal-5/index.html">
 <meta property="og:site_name" content="Jackey">
-<meta property="article:published_time" content="2026-11-09">
+<meta property="article:published_time" content="2026-10-24">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-T5ZPP8R1XC"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-T5ZPP8R1XC");</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -158,6 +158,41 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
   .photo-grid-3 .photo-item:first-child{grid-column:1/3;}
   footer{flex-direction:column;gap:1rem;}
 }
+
+/* STOP LIST + COST */
+.stop-hint{font-size:0.72rem;color:var(--ink-light);margin:1rem 0 0.4rem;}
+.stop-list{list-style:none;margin:0.4rem 0 1.2rem;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.stop-list li{padding:0.65rem 0.9rem;border-bottom:1px solid var(--line);font-size:0.82rem;cursor:pointer;transition:background 0.15s;}
+.stop-row{display:flex;gap:0.7rem;}
+.stop-photos{display:none;grid-template-columns:repeat(3,1fr);gap:0.5rem;margin:0.7rem 0 0.2rem 1.7rem;}
+.stop-list li.focus .stop-photos{display:grid;}
+.stop-photos .photo-slot{aspect-ratio:4/3;width:100%;}
+.stop-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;display:block;}
+.stop-list li:last-child{border-bottom:none;}
+.stop-list li:hover{background:var(--bg-2);}
+.stop-list li.focus{background:var(--accent-light);}
+.stop-ic{flex-shrink:0;width:22px;text-align:center;}
+.stop-name{font-weight:700;color:var(--ink);}
+.stop-addr{font-size:0.72rem;color:var(--ink-light);margin-top:0.1rem;word-break:break-word;}
+.cost-box{display:flex;flex-wrap:wrap;gap:0.6rem 1.5rem;background:var(--accent-light);border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:0.8rem 1rem;margin:1.2rem 0;font-size:0.83rem;color:#1e40af;line-height:1.6;}
+.lightbox{position:fixed;inset:0;z-index:500;background:rgba(0,0,0,0.88);display:none;align-items:center;justify-content:center;padding:2rem;cursor:zoom-out;}
+.lightbox.open{display:flex;}
+.lightbox img{max-width:100%;max-height:100%;border-radius:8px;}
+.lightbox .lb-empty{width:min(90vw,900px);aspect-ratio:4/3;background:#2a2d36;border-radius:8px;}
+.lightbox-close{position:absolute;top:1rem;right:1.2rem;color:#fff;font-size:1.8rem;line-height:1;}
+.stop-photos>*{cursor:zoom-in;}
+.overview-text{font-family:'Noto Serif TC',serif;font-size:clamp(1.05rem,2.2vw,1.3rem);line-height:1.8;text-align:center;color:var(--ink);margin-bottom:2.5rem;}
+.cost-summary{margin:0 0 3rem;}
+.cost-summary h3{font-family:'Noto Serif TC',serif;font-size:1.2rem;margin-bottom:0.4rem;}
+.summary-meta{font-size:0.8rem;color:var(--ink-mid);margin-bottom:1.2rem;}
+.cost-table{width:100%;border-collapse:collapse;font-size:0.78rem;}
+.cost-table th,.cost-table td{text-align:left;padding:0.55rem 0.3rem;border-bottom:1px solid var(--line);}
+.cost-table th{font-size:0.68rem;color:var(--ink-light);font-weight:500;}
+.cost-table td:nth-child(n+2),.cost-table th:nth-child(n+2){text-align:right;white-space:nowrap;}
+.cost-table tr.total td{font-weight:900;border-bottom:none;color:var(--ink);}
+.map-stop-tip{font-family:'DM Sans','Noto Sans TC',sans-serif;font-size:11px;font-weight:700;}
+.map-pin-wrap{background:none;border:none;}
+.map-pin{width:26px;height:26px;border-radius:50% 50% 50% 0;background:#ef4444;transform:rotate(-45deg);border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.35);margin:2px 0 0 2px;}
 </style>
 </head>
 <body>
@@ -178,40 +213,31 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
 
 <!-- Hero -->
 <div class="hero-wrap">
-  <div class="photo-slot photo-slot-lg" style="position:absolute;inset:0;margin:0;border-radius:0;border:none;aspect-ratio:unset;height:100%;"></div>
+  <img class="hero-img" src="hero.jpg" alt="Caboolture → Melbourne" onerror="this.style.display='none'">
   <div class="hero-content">
-    <p class="hero-eyebrow" data-zh="澳洲公路旅遊" data-en="Australian Road Trip">澳洲公路旅遊</p>
-    <h1 class="hero-title" data-zh="布里斯本 → 墨爾本<br>7 天公路旅遊" data-en="Brisbane → Melbourne<br>7-Day Road Trip">布里斯本 → 墨爾本<br>7 天公路旅遊</h1>
-    <p class="hero-sub" data-zh="沿著澳洲東岸一路往南，2,000 公里的公路記錄。" data-en="Driving south along Australia's east coast — 2,000 kilometres of open road.">沿著澳洲東岸一路往南，2,000 公里的公路記錄。</p>
+    <p class="hero-eyebrow" data-zh="澳洲公路旅遊 · 2026.10.24 – 10.30" data-en="Australian Road Trip · 24 – 30 Oct 2026">澳洲公路旅遊 · 2026.10.24 – 10.30</p>
+    <h1 class="hero-title" data-zh="卡布邱 → 墨爾本<br>出發囉，我的第一次公路旅行" data-en="Caboolture → Melbourne<br>Off we go — my first ever road trip">卡布邱 → 墨爾本<br>出發囉，我的第一次公路旅行</h1>
+    <p class="hero-sub" data-zh="沿著澳洲東岸一路往南，經過科夫港、紐卡斯爾、雪梨與坎培拉。" data-en="Driving south along Australia's east coast via Coffs Harbour, Newcastle, Sydney and Canberra.">沿著澳洲東岸一路往南，經過科夫港、紐卡斯爾、雪梨與坎培拉。</p>
   </div>
   <div class="hero-scroll"><div class="hero-scroll-line"></div><span>SCROLL</span></div>
 </div>
 
-<!-- Overview stats -->
 <div class="overview">
-  <div class="overview-stats">
-    <div class="stat-cell"><div class="stat-icon">📅</div><div class="stat-value">7</div><div class="stat-label" data-zh="天" data-en="Days">天</div></div>
-    <div class="stat-cell"><div class="stat-icon">🚗</div><div class="stat-value">~2,000</div><div class="stat-label" data-zh="公里" data-en="Kilometres">公里</div></div>
-    <div class="stat-cell"><div class="stat-icon">📍</div><div class="stat-value">7</div><div class="stat-label" data-zh="個城市" data-en="Cities">個城市</div></div>
-    <div class="stat-cell"><div class="stat-icon">🛣️</div><div class="stat-value">Pacific Hwy</div><div class="stat-label" data-zh="主要路線" data-en="Main Route">主要路線</div></div>
-  </div>
+  <p class="overview-text" data-zh="7 天、30 小時、2110 公里、無數個大小城鎮，人生第一次的公路之旅" data-en="7 days, 30 hours, 2,110 km, countless towns big and small — my first ever road trip">7 天、30 小時、2110 公里、無數個大小城鎮，人生第一次的公路之旅</p>
 </div>
 
-<!-- Two-column: left = days, right = sticky map -->
 <div class="trip-layout">
 
-  <!-- LEFT: day content -->
   <div class="days-content-wrap">
   <div class="days-content">
 
-    <!-- Route strip -->
     <div class="route-strip">
-      <span class="route-city">Brisbane</span><span class="route-arrow">▶</span>
-      <span class="route-city">Gold Coast</span><span class="route-arrow">▶</span>
-      <span class="route-city">Byron Bay</span><span class="route-arrow">▶</span>
+      <span class="route-city">Caboolture</span><span class="route-arrow">▶</span>
+      <span class="route-city">Coffs Harbour</span><span class="route-arrow">▶</span>
+      <span class="route-city">Newcastle</span><span class="route-arrow">▶</span>
       <span class="route-city">Sydney</span><span class="route-arrow">▶</span>
       <span class="route-city">Canberra</span><span class="route-arrow">▶</span>
-      <span class="route-city">Albury</span><span class="route-arrow">▶</span>
+      <span class="route-city">Wodonga</span><span class="route-arrow">▶</span>
       <span class="route-city">Melbourne</span>
     </div>
 
@@ -220,25 +246,26 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
       <div class="day-header">
         <div class="day-num" id="badge-1"><span class="day-num-label">DAY</span><span class="day-num-val">1</span></div>
         <div class="day-header-info">
-          <p class="day-route" data-zh="Brisbane → Gold Coast" data-en="Brisbane → Gold Coast">Brisbane → Gold Coast</p>
+          <p class="day-route" data-zh="卡布邱 → 科夫港" data-en="Caboolture → Coffs Harbour">卡布邱 → 科夫港</p>
           <div class="day-meta">
-            <span class="day-meta-item">🚗 <span data-zh="約 80 公里" data-en="~80 km">約 80 公里</span></span>
-            <span class="day-meta-item">⏱ <span data-zh="約 1 小時" data-en="~1 hr">約 1 小時</span></span>
+            <span class="day-meta-item">📅 10/24</span>
+            <span class="day-meta-item">🚗 <span data-zh="約 560 公里" data-en="~560 km">約 560 公里</span></span>
+            <span class="day-meta-item">⏱ <span data-zh="約 6.5 小時" data-en="~6.5 hrs">約 6.5 小時</span></span>
           </div>
         </div>
       </div>
-      <div class="spots">
-        <span class="spot-tag">📍 Surfers Paradise</span>
-        <span class="spot-tag">🏄 Coolangatta Beach</span>
-        <span class="spot-tag">🌅 Burleigh Heads</span>
-      </div>
-      <p class="article-p" data-zh="旅程的第一天，從布里斯本出發，沿著 Pacific Motorway 往南開，大約一個小時就能抵達黃金海岸。黃金海岸是澳洲最著名的度假勝地，以綿長的白沙灘和完美的衝浪浪點聞名。" data-en="Day one starts in Brisbane, heading south on the Pacific Motorway. Around an hour later, you roll into the Gold Coast — Australia's most famous resort destination, known for its long stretches of white sand and perfect surf breaks.">旅程的第一天，從布里斯本出發，沿著 Pacific Motorway 往南開，大約一個小時就能抵達黃金海岸。</p>
-      <p class="article-p" data-zh="推薦先到 <strong>Burleigh Heads</strong> 走走，這裡的海灘比 Surfers Paradise 安靜許多，附近也有很多不錯的咖啡廳和餐廳。傍晚可以到 <strong>Coolangatta</strong> 看夕陽，這裡是昆士蘭與新南威爾斯的州界，也是海岸線特別漂亮的地方。" data-en="Start with <strong>Burleigh Heads</strong> — far quieter than Surfers Paradise, with great cafés nearby. In the evening, head to <strong>Coolangatta</strong> for the sunset. It sits right on the Queensland–NSW border with one of the most beautiful stretches of coastline on the whole trip.">推薦先到 <strong>Burleigh Heads</strong> 走走，這裡的海灘比 Surfers Paradise 安靜許多。傍晚可以到 <strong>Coolangatta</strong> 看夕陽，這裡是昆士蘭與新南威爾斯的州界。</p>
-      <div class="tip-box" data-zh="💡 小提醒：黃金海岸停車場通常需要付費，建議把車停在稍微偏遠的地方再步行前往海灘，可以省下不少停車費。" data-en="💡 Tip: Paid parking is everywhere in the Gold Coast. Park a little further back from the beach and walk — you'll save quite a bit.">💡 小提醒：黃金海岸停車場通常需要付費，建議把車停在稍微偏遠的地方再步行前往海灘。</div>
-      <div class="photo-grid-3">
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
+      <p class="article-p" data-zh="旅程第一天，從 Caboolture South 出發，沿著 Pacific Motorway 一路往南。第一站先到昆士蘭與新南威爾斯的州界，在 &lt;strong&gt;Tweed Heads&lt;/strong&gt; 看交界碑，再到 Coolangatta 的 &lt;strong&gt;危險角（Point Danger）&lt;/strong&gt;。" data-en="Day one starts from Caboolture South, heading south on the Pacific Motorway. The first stop is the Queensland–NSW border: the border marker at &lt;strong&gt;Tweed Heads&lt;/strong&gt;, then &lt;strong&gt;Point Danger&lt;/strong&gt; in Coolangatta.">旅程第一天，從 Caboolture South 出發，沿著 Pacific Motorway 一路往南。第一站先到昆士蘭與新南威爾斯的州界，在 <strong>Tweed Heads</strong> 看交界碑，再到 Coolangatta 的 <strong>危險角（Point Danger）</strong>。</p>
+      <p class="article-p" data-zh="接著繼續往南開，抵達 Coffs Harbour，在地標 &lt;strong&gt;大香蕉（Big Banana）&lt;/strong&gt; 停留後入住。" data-en="Then keep driving south to Coffs Harbour, stopping at the landmark &lt;strong&gt;Big Banana&lt;/strong&gt; before checking in.">接著繼續往南開，抵達 Coffs Harbour，在地標 <strong>大香蕉（Big Banana）</strong> 停留後入住。</p>
+      <p class="stop-hint" data-zh="點擊景點，可在右側地圖上定位" data-en="Click a stop to locate it on the map">點擊景點，可在右側地圖上定位</p>
+      <ul class="stop-list">
+        <li data-day="1" data-i="0"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="交界碑" data-en="Border Marker">交界碑</div><div class="stop-addr">2-30 Wharf St, Tweed Heads NSW 2485</div></div></div><div class="stop-photos"><img src="photos/day1-01.jpg" alt="Border Marker" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day1-02.jpg" alt="Border Marker" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="1" data-i="1"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="危險角" data-en="Point Danger">危險角</div><div class="stop-addr">1/3 Tweed Terrace, Coolangatta QLD 4225</div></div></div><div class="stop-photos"><img src="photos/day1-03.jpg" alt="Point Danger" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day1-04.jpg" alt="Point Danger" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="1" data-i="2"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="大香蕉" data-en="Big Banana">大香蕉</div><div class="stop-addr">351 Pacific Hwy, Coffs Harbour NSW 2450</div></div></div><div class="stop-photos"><img src="photos/day1-05.jpg" alt="Big Banana" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day1-06.jpg" alt="Big Banana" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="1" data-i="3"><div class="stop-row"><span class="stop-ic">🛏️</span><div><div class="stop-name" data-zh="住宿：Airbnb" data-en="Stay: Airbnb">住宿：Airbnb</div><div class="stop-addr">6 San Francisco Ave, Coffs Harbour NSW 2450</div></div></div></li>
+      </ul>
+      <div class="cost-box">
+        <span data-zh="住宿 AU$38.48" data-en="Stay AU$38.48">住宿 AU$38.48</span>
+        <span data-zh="加油 AU$20" data-en="Fuel AU$20">加油 AU$20</span>
       </div>
     </div>
 
@@ -249,25 +276,26 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
       <div class="day-header">
         <div class="day-num" id="badge-2"><span class="day-num-label">DAY</span><span class="day-num-val">2</span></div>
         <div class="day-header-info">
-          <p class="day-route" data-zh="Gold Coast → Byron Bay" data-en="Gold Coast → Byron Bay">Gold Coast → Byron Bay</p>
+          <p class="day-route" data-zh="科夫港 → 紐卡斯爾" data-en="Coffs Harbour → Newcastle">科夫港 → 紐卡斯爾</p>
           <div class="day-meta">
-            <span class="day-meta-item">🚗 <span data-zh="約 100 公里" data-en="~100 km">約 100 公里</span></span>
-            <span class="day-meta-item">⏱ <span data-zh="約 1.5 小時" data-en="~1.5 hrs">約 1.5 小時</span></span>
+            <span class="day-meta-item">📅 10/25</span>
+            <span class="day-meta-item">🚗 <span data-zh="約 430 公里" data-en="~430 km">約 430 公里</span></span>
+            <span class="day-meta-item">⏱ <span data-zh="約 5 小時" data-en="~5 hrs">約 5 小時</span></span>
           </div>
         </div>
       </div>
-      <div class="spots">
-        <span class="spot-tag">🌊 Main Beach</span>
-        <span class="spot-tag">🏔️ Cape Byron Lighthouse</span>
-        <span class="spot-tag">☕ Byron Bay Town</span>
-      </div>
-      <p class="article-p" data-zh="越過州界進入新南威爾斯，第一站是充滿波希米亞風情的 <strong>Byron Bay</strong>。這裡是澳洲大陸最東端的城市，也是許多衝浪客、背包客和藝術家聚集的地方。" data-en="Cross into New South Wales, and your first stop is the bohemian coastal town of <strong>Byron Bay</strong> — the easternmost point of mainland Australia, and a magnet for surfers, backpackers, and artists.">越過州界進入新南威爾斯，第一站是充滿波希米亞風情的 <strong>Byron Bay</strong>。這裡是澳洲大陸最東端的城市。</p>
-      <p class="article-p" data-zh="必去的是 <strong>Cape Byron Lighthouse</strong>，從山頂可以俯瞰整個海岸線，天氣好的時候甚至可以看到海豚在海中游泳。小鎮本身也很值得慢慢逛，市集、咖啡廳和小店林立。" data-en="Don't miss <strong>Cape Byron Lighthouse</strong> — the views over the coastline from the top are stunning, and on a clear day you might spot dolphins below. The town itself is worth a slow afternoon wander too.">必去的是 <strong>Cape Byron Lighthouse</strong>，從山頂可以俯瞰整個海岸線。小鎮本身也很值得慢慢逛，市集和咖啡廳林立。</p>
-      <div class="tip-box" data-zh="💡 小提醒：Byron Bay 的停車位非常搶手，建議早上早點出發，或是把車停在外圍的免費停車場，再步行或騎腳踏車進市區。" data-en="💡 Tip: Parking in Byron Bay fills up fast. Head in early or park at the outer free lots and walk or cycle into town.">💡 小提醒：Byron Bay 的停車位非常搶手，建議早上早點出發或停在外圍免費停車場。</div>
-      <div class="photo-grid-3">
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
+      <p class="article-p" data-zh="從 Coffs Harbour 出發，先在 &lt;strong&gt;木屐穀倉&lt;/strong&gt; 和 &lt;strong&gt;Jetty Beach&lt;/strong&gt; 走走，再一路南下到 Port Macquarie 的 &lt;strong&gt;Town Beach Breakwall&lt;/strong&gt;。" data-en="Leave Coffs Harbour and start with the &lt;strong&gt;Clog Barn&lt;/strong&gt; and &lt;strong&gt;Jetty Beach&lt;/strong&gt;, then drive south to the &lt;strong&gt;Town Beach Breakwall&lt;/strong&gt; in Port Macquarie.">從 Coffs Harbour 出發，先在 <strong>木屐穀倉</strong> 和 <strong>Jetty Beach</strong> 走走，再一路南下到 Port Macquarie 的 <strong>Town Beach Breakwall</strong>。</p>
+      <p class="article-p" data-zh="傍晚抵達 Newcastle，到 &lt;strong&gt;Nobbys Lighthouse&lt;/strong&gt; 看燈塔，之後前往 Bonnells Bay 住宿。" data-en="Reach Newcastle in the evening for &lt;strong&gt;Nobbys Lighthouse&lt;/strong&gt;, then head to Bonnells Bay for the night.">傍晚抵達 Newcastle，到 <strong>Nobbys Lighthouse</strong> 看燈塔，之後前往 Bonnells Bay 住宿。</p>
+      <ul class="stop-list">
+        <li data-day="2" data-i="0"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="木屐穀倉" data-en="Clog Barn">木屐穀倉</div><div class="stop-addr">215 Pacific Hwy, Coffs Harbour NSW 2450</div></div></div><div class="stop-photos"><img src="photos/day2-01.jpg" alt="Clog Barn" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day2-02.jpg" alt="Clog Barn" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="2" data-i="1"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="Jetty Beach" data-en="Jetty Beach">Jetty Beach</div><div class="stop-addr">Jordan Esplanade, Coffs Harbour NSW 2450</div></div></div><div class="stop-photos"><img src="photos/day2-03.jpg" alt="Jetty Beach" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day2-04.jpg" alt="Jetty Beach" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="2" data-i="2"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="Town Beach Breakwall" data-en="Town Beach Breakwall">Town Beach Breakwall</div><div class="stop-addr">1 Munster St, Port Macquarie NSW 2444</div></div></div><div class="stop-photos"><img src="photos/day2-05.jpg" alt="Town Beach Breakwall" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day2-06.jpg" alt="Town Beach Breakwall" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day2-07.jpg" alt="Town Beach Breakwall" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="2" data-i="3"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="Nobbys Lighthouse" data-en="Nobbys Lighthouse">Nobbys Lighthouse</div><div class="stop-addr">Nobbys Rd, Newcastle East NSW 2300</div></div></div><div class="stop-photos"><img src="photos/day2-08.jpg" alt="Nobbys Lighthouse" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day2-09.jpg" alt="Nobbys Lighthouse" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="2" data-i="4"><div class="stop-row"><span class="stop-ic">🛏️</span><div><div class="stop-name" data-zh="住宿：Bay Hotel Motel" data-en="Stay: Bay Hotel Motel">住宿：Bay Hotel Motel</div><div class="stop-addr">320 Fishery Point Rd, Bonnells Bay NSW 2264</div></div></div></li>
+      </ul>
+      <div class="cost-box">
+        <span data-zh="住宿 AU$47.5" data-en="Stay AU$47.5">住宿 AU$47.5</span>
+        <span data-zh="加油 AU$32.5" data-en="Fuel AU$32.5">加油 AU$32.5</span>
       </div>
     </div>
 
@@ -278,25 +306,24 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
       <div class="day-header">
         <div class="day-num" id="badge-3"><span class="day-num-label">DAY</span><span class="day-num-val">3</span></div>
         <div class="day-header-info">
-          <p class="day-route" data-zh="Byron Bay → Sydney" data-en="Byron Bay → Sydney">Byron Bay → Sydney</p>
+          <p class="day-route" data-zh="紐卡斯爾 → 雪梨" data-en="Newcastle → Sydney">紐卡斯爾 → 雪梨</p>
           <div class="day-meta">
-            <span class="day-meta-item">🚗 <span data-zh="約 770 公里" data-en="~770 km">約 770 公里</span></span>
-            <span class="day-meta-item">⏱ <span data-zh="約 8 小時" data-en="~8 hrs">約 8 小時</span></span>
+            <span class="day-meta-item">📅 10/26</span>
+            <span class="day-meta-item">🚗 <span data-zh="約 130 公里" data-en="~130 km">約 130 公里</span></span>
+            <span class="day-meta-item">⏱ <span data-zh="約 2 小時" data-en="~2 hrs">約 2 小時</span></span>
           </div>
         </div>
       </div>
-      <div class="spots">
-        <span class="spot-tag">🌉 Harbour Bridge</span>
-        <span class="spot-tag">🎭 Opera House</span>
-        <span class="spot-tag">🏖️ Bondi Beach</span>
-      </div>
-      <p class="article-p" data-zh="今天是整趟旅程中開車時間最長的一天，從 Byron Bay 到雪梨大約需要 8 小時。建議早起出發，中途可以在 <strong>Coffs Harbour</strong> 或 <strong>Port Macquarie</strong> 休息吃午餐。" data-en="Today is the longest driving day — roughly 8 hours from Byron Bay to Sydney. Set off early and stop for lunch in <strong>Coffs Harbour</strong> or <strong>Port Macquarie</strong> along the way.">今天是整趟旅程中開車時間最長的一天，從 Byron Bay 到雪梨大約需要 8 小時。建議早起出發，中途可以在 <strong>Coffs Harbour</strong> 或 <strong>Port Macquarie</strong> 休息。</p>
-      <p class="article-p" data-zh="抵達雪梨之後，如果時間還早，可以先去 <strong>Bondi Beach</strong> 吹吹風，或是到 Circular Quay 附近走走，遠遠地看一眼歌劇院和海港大橋。正式的雪梨觀光留到明天再好好安排。" data-en="If you arrive with daylight to spare, swing by <strong>Bondi Beach</strong> for some fresh air, or head down to Circular Quay for a first glimpse of the Opera House and Harbour Bridge. Save the proper sightseeing for tomorrow.">抵達後如果時間還早，可以先去 <strong>Bondi Beach</strong> 吹吹風，或到 Circular Quay 附近走走。正式的雪梨觀光留到明天。</p>
-      <div class="tip-box" data-zh="💡 小提醒：這天路程很長，建議不要貪玩，盡量在天黑前抵達雪梨。澳洲高速公路限速 110km/h，請遵守速限。" data-en="💡 Tip: This is a long day — aim to reach Sydney before dark. Speed limit on the highway is 110 km/h.">💡 小提醒：這天路程很長，盡量在天黑前抵達雪梨。澳洲高速公路限速 110km/h。</div>
-      <div class="photo-grid-3">
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
+      <p class="article-p" data-zh="從 Bonnells Bay 出發，一路開到雪梨。今天在市區逛了 &lt;strong&gt;Luna Park&lt;/strong&gt;、&lt;strong&gt;雪梨歌劇院&lt;/strong&gt;，也在市區 City Walk，並逛了 &lt;strong&gt;The Rocks Market&lt;/strong&gt;。" data-en="Drive from Bonnells Bay into Sydney. Today covered &lt;strong&gt;Luna Park&lt;/strong&gt;, the &lt;strong&gt;Sydney Opera House&lt;/strong&gt;, a city walk, and the &lt;strong&gt;The Rocks Market&lt;/strong&gt;.">從 Bonnells Bay 出發，一路開到雪梨。今天在市區逛了 <strong>Luna Park</strong>、<strong>雪梨歌劇院</strong>，也在市區 City Walk，並逛了 <strong>The Rocks Market</strong>。</p>
+      <ul class="stop-list">
+        <li data-day="3" data-i="0"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="Luna Park" data-en="Luna Park">Luna Park</div><div class="stop-addr">1 Olympic Dr, Milsons Point NSW 2061</div></div></div><div class="stop-photos"><img src="photos/day3-01.jpg" alt="Luna Park" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day3-02.jpg" alt="Luna Park" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day3-03.jpg" alt="Luna Park" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="3" data-i="1"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="雪梨歌劇院" data-en="Sydney Opera House">雪梨歌劇院</div><div class="stop-addr">Bennelong Point, Sydney NSW 2000</div></div></div><div class="stop-photos"><img src="photos/day3-04.jpg" alt="Sydney Opera House" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day3-05.jpg" alt="Sydney Opera House" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day3-06.jpg" alt="Sydney Opera House" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day3-07.jpg" alt="Sydney Opera House" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="3" data-i="2"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="City Walk" data-en="City Walk">City Walk</div></div></div><div class="stop-photos"><img src="photos/day3-08.jpg" alt="City Walk" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day3-09.jpg" alt="City Walk" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="3" data-i="3"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="The Rocks Market" data-en="The Rocks Market">The Rocks Market</div></div></div><div class="stop-photos"><img src="photos/day3-10.jpg" alt="The Rocks Market" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day3-11.jpg" alt="The Rocks Market" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="3" data-i="4"><div class="stop-row"><span class="stop-ic">🛏️</span><div><div class="stop-name" data-zh="住宿：Airbnb" data-en="Stay: Airbnb">住宿：Airbnb</div><div class="stop-addr">3 Sturt St, Darlinghurst NSW 2010</div></div></div></li>
+      </ul>
+      <div class="cost-box">
+        <span data-zh="住宿 AU$49.1" data-en="Stay AU$49.1">住宿 AU$49.1</span>
       </div>
     </div>
 
@@ -307,25 +334,22 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
       <div class="day-header">
         <div class="day-num" id="badge-4"><span class="day-num-label">DAY</span><span class="day-num-val">4</span></div>
         <div class="day-header-info">
-          <p class="day-route" data-zh="Sydney 市區遊" data-en="Sydney City Day">Sydney 市區遊</p>
+          <p class="day-route" data-zh="雪梨 Day 2：藍山" data-en="Sydney Day 2: Blue Mountains">雪梨 Day 2：藍山</p>
           <div class="day-meta">
-            <span class="day-meta-item">📍 <span data-zh="留宿雪梨" data-en="Stay in Sydney">留宿雪梨</span></span>
-            <span class="day-meta-item">🚶 <span data-zh="步行為主" data-en="Mostly on foot">步行為主</span></span>
+            <span class="day-meta-item">📅 10/27</span>
+            <span class="day-meta-item">🚗 <span data-zh="來回約 220 公里" data-en="~220 km round trip">來回約 220 公里</span></span>
+            <span class="day-meta-item">⏱ <span data-zh="一整天" data-en="Full day">一整天</span></span>
           </div>
         </div>
       </div>
-      <div class="spots">
-        <span class="spot-tag">🌉 Harbour Bridge Walk</span>
-        <span class="spot-tag">🎭 Opera House</span>
-        <span class="spot-tag">⛴️ Manly Ferry</span>
-      </div>
-      <p class="article-p" data-zh="在雪梨留一整天好好玩。早上可以步行到 <strong>Sydney Harbour Bridge</strong> 拍照，接著沿著海邊散步到 <strong>Opera House</strong>，欣賞這座世界知名的建築。" data-en="A full day to explore Sydney properly. Start with a walk to <strong>Sydney Harbour Bridge</strong> for photos, then stroll along the waterfront to the <strong>Opera House</strong>.">在雪梨留一整天好好玩。早上步行到 <strong>Sydney Harbour Bridge</strong> 拍照，接著沿海邊散步到 <strong>Opera House</strong>。</p>
-      <p class="article-p" data-zh="下午推薦搭渡輪去 <strong>Manly Beach</strong>，從 Circular Quay 出發大約 30 分鐘就能抵達，渡輪上可以欣賞雪梨灣的全景。Manly 是個比 Bondi 更悠閒的海灘。" data-en="In the afternoon, take the ferry from Circular Quay to <strong>Manly Beach</strong> — about 30 minutes with great harbour views. Manly is more laid-back than Bondi and perfect for a relaxed afternoon.">下午搭渡輪去 <strong>Manly Beach</strong>，從 Circular Quay 出發約 30 分鐘，渡輪上可以欣賞雪梨灣全景。</p>
-      <div class="tip-box" data-zh="💡 小提醒：雪梨市區交通使用 Opal Card，可以在便利商店購買加值。搭渡輪去 Manly 的票價也包含在 Opal Card 裡。" data-en="💡 Tip: Get an Opal Card for Sydney's transport — available at convenience stores. The Manly ferry is covered on Opal too.">💡 小提醒：雪梨市區交通使用 Opal Card，可在便利商店購買。搭渡輪去 Manly 也包含在內。</div>
-      <div class="photo-grid-3">
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
+      <p class="article-p" data-zh="雪梨的第二天，前往 &lt;strong&gt;藍山&lt;/strong&gt; 一日遊，晚上回到雪梨住宿。" data-en="Second day in Sydney: a day trip to the &lt;strong&gt;Blue Mountains&lt;/strong&gt;, then back to Sydney for the night.">雪梨的第二天，前往 <strong>藍山</strong> 一日遊，晚上回到雪梨住宿。</p>
+      <ul class="stop-list">
+        <li data-day="4" data-i="0"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="藍山" data-en="Blue Mountains">藍山</div></div></div><div class="stop-photos"><img src="photos/day4-01.jpg" alt="Blue Mountains" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day4-02.jpg" alt="Blue Mountains" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day4-03.jpg" alt="Blue Mountains" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day4-04.jpg" alt="Blue Mountains" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="4" data-i="1"><div class="stop-row"><span class="stop-ic">🛏️</span><div><div class="stop-name" data-zh="住宿：Airbnb" data-en="Stay: Airbnb">住宿：Airbnb</div><div class="stop-addr">3 Sturt St, Darlinghurst NSW 2010</div></div></div></li>
+      </ul>
+      <div class="cost-box">
+        <span data-zh="住宿 AU$49.1" data-en="Stay AU$49.1">住宿 AU$49.1</span>
+        <span data-zh="藍山門票 AU$51.5" data-en="Blue Mountains ticket AU$51.5">藍山門票 AU$51.5</span>
       </div>
     </div>
 
@@ -336,25 +360,26 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
       <div class="day-header">
         <div class="day-num" id="badge-5"><span class="day-num-label">DAY</span><span class="day-num-val">5</span></div>
         <div class="day-header-info">
-          <p class="day-route" data-zh="Sydney → Canberra" data-en="Sydney → Canberra">Sydney → Canberra</p>
+          <p class="day-route" data-zh="雪梨 Day 3 → 坎培拉" data-en="Sydney Day 3 → Canberra">雪梨 Day 3 → 坎培拉</p>
           <div class="day-meta">
-            <span class="day-meta-item">🚗 <span data-zh="約 290 公里" data-en="~290 km">約 290 公里</span></span>
-            <span class="day-meta-item">⏱ <span data-zh="約 3 小時" data-en="~3 hrs">約 3 小時</span></span>
+            <span class="day-meta-item">📅 10/28</span>
+            <span class="day-meta-item">🚗 <span data-zh="約 300 公里" data-en="~300 km">約 300 公里</span></span>
+            <span class="day-meta-item">⏱ <span data-zh="約 3.5 小時" data-en="~3.5 hrs">約 3.5 小時</span></span>
           </div>
         </div>
       </div>
-      <div class="spots">
-        <span class="spot-tag">🏛️ Parliament House</span>
-        <span class="spot-tag">🏞️ Lake Burley Griffin</span>
-        <span class="spot-tag">🎨 National Gallery</span>
-      </div>
-      <p class="article-p" data-zh="離開雪梨，往南開約 3 小時抵達澳洲的首都 <strong>坎培拉</strong>。坎培拉是一座規劃城市，到處都是寬闊的大道和大型政府建築，氣質和雪梨、墨爾本截然不同。" data-en="Leave Sydney and drive south for around 3 hours to reach Australia's capital, <strong>Canberra</strong>. It's a planned city — wide boulevards, grand government buildings, a completely different feel from Sydney or Melbourne.">離開雪梨，往南開約 3 小時抵達澳洲首都 <strong>坎培拉</strong>。這是一座規劃城市，氣質和雪梨截然不同。</p>
-      <p class="article-p" data-zh="必去的景點包括 <strong>Parliament House</strong>（澳洲國會大廈）和 <strong>Lake Burley Griffin</strong>（人工湖）。如果對藝術有興趣，<strong>National Gallery of Australia</strong> 是免費入場的，館藏非常豐富。" data-en="Top sights include <strong>Parliament House</strong> and the scenic <strong>Lake Burley Griffin</strong>. If you're into art, the <strong>National Gallery of Australia</strong> has an excellent collection and is free to enter.">必去 <strong>Parliament House</strong> 和 <strong>Lake Burley Griffin</strong>。<strong>National Gallery of Australia</strong> 免費入場，館藏豐富。</p>
-      <div class="tip-box" data-zh="💡 小提醒：坎培拉冬天非常冷，即使是夏天晚上也會降溫很快，記得帶一件厚外套。" data-en="💡 Tip: Canberra gets cold — even in summer the nights drop sharply. Bring a warm layer.">💡 小提醒：坎培拉即使夏天晚上也會降溫很快，記得帶外套。</div>
-      <div class="photo-grid-3">
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
+      <p class="article-p" data-zh="離開雪梨前，先把最後一天的市區行程走完：&lt;strong&gt;Old Sydney Fish Market&lt;/strong&gt;、&lt;strong&gt;Art Gallery of New South Wales&lt;/strong&gt;、&lt;strong&gt;聖母主教座堂&lt;/strong&gt;，還有 &lt;strong&gt;The University of Sydney&lt;/strong&gt;。" data-en="Before leaving Sydney, wrap up the city: the &lt;strong&gt;Old Sydney Fish Market&lt;/strong&gt;, &lt;strong&gt;Art Gallery of New South Wales&lt;/strong&gt;, &lt;strong&gt;St Mary&#x27;s Cathedral&lt;/strong&gt;, and &lt;strong&gt;The University of Sydney&lt;/strong&gt;.">離開雪梨前，先把最後一天的市區行程走完：<strong>Old Sydney Fish Market</strong>、<strong>Art Gallery of New South Wales</strong>、<strong>聖母主教座堂</strong>，還有 <strong>The University of Sydney</strong>。</p>
+      <p class="article-p" data-zh="之後往南開到坎培拉近郊的 Sutton 住宿。" data-en="Then drive south to Sutton, just outside Canberra, for the night.">之後往南開到坎培拉近郊的 Sutton 住宿。</p>
+      <ul class="stop-list">
+        <li data-day="5" data-i="0"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="Old Sydney Fish Market" data-en="Old Sydney Fish Market">Old Sydney Fish Market</div><div class="stop-addr">Bridge Rd, Glebe NSW 2037</div></div></div><div class="stop-photos"><img src="photos/day5-01.jpg" alt="Old Sydney Fish Market" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day5-02.jpg" alt="Old Sydney Fish Market" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day5-03.jpg" alt="Old Sydney Fish Market" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="5" data-i="1"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="Art Gallery of New South Wales" data-en="Art Gallery of New South Wales">Art Gallery of New South Wales</div><div class="stop-addr">Art Gallery Rd, Sydney NSW 2000</div></div></div><div class="stop-photos"><img src="photos/day5-04.jpg" alt="Art Gallery of New South Wales" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day5-05.jpg" alt="Art Gallery of New South Wales" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day5-06.jpg" alt="Art Gallery of New South Wales" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="5" data-i="2"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="聖母主教座堂" data-en="St Mary&#x27;s Cathedral">聖母主教座堂</div><div class="stop-addr">St Mary&#x27;s Rd, Sydney NSW 2000</div></div></div><div class="stop-photos"><img src="photos/day5-07.jpg" alt="St Mary&#x27;s Cathedral" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day5-08.jpg" alt="St Mary&#x27;s Cathedral" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day5-09.jpg" alt="St Mary&#x27;s Cathedral" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="5" data-i="3"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="The University of Sydney" data-en="The University of Sydney">The University of Sydney</div><div class="stop-addr">Camperdown NSW 2050</div></div></div><div class="stop-photos"><img src="photos/day5-10.jpg" alt="The University of Sydney" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day5-11.jpg" alt="The University of Sydney" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day5-12.jpg" alt="The University of Sydney" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="5" data-i="4"><div class="stop-row"><span class="stop-ic">🛏️</span><div><div class="stop-name" data-zh="住宿：Capital Country Holiday Park" data-en="Stay: Capital Country Holiday Park">住宿：Capital Country Holiday Park</div><div class="stop-addr">47 Bridges Road, Sutton NSW 2620</div></div></div></li>
+      </ul>
+      <div class="cost-box">
+        <span data-zh="住宿 AU$47" data-en="Stay AU$47">住宿 AU$47</span>
+        <span data-zh="加油 AU$26" data-en="Fuel AU$26">加油 AU$26</span>
       </div>
     </div>
 
@@ -365,25 +390,25 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
       <div class="day-header">
         <div class="day-num" id="badge-6"><span class="day-num-label">DAY</span><span class="day-num-val">6</span></div>
         <div class="day-header-info">
-          <p class="day-route" data-zh="Canberra → Albury" data-en="Canberra → Albury">Canberra → Albury</p>
+          <p class="day-route" data-zh="坎培拉 → 沃東加" data-en="Canberra → Wodonga">坎培拉 → 沃東加</p>
           <div class="day-meta">
-            <span class="day-meta-item">🚗 <span data-zh="約 330 公里" data-en="~330 km">約 330 公里</span></span>
-            <span class="day-meta-item">⏱ <span data-zh="約 3.5 小時" data-en="~3.5 hrs">約 3.5 小時</span></span>
+            <span class="day-meta-item">📅 10/29</span>
+            <span class="day-meta-item">🚗 <span data-zh="約 350 公里" data-en="~350 km">約 350 公里</span></span>
+            <span class="day-meta-item">⏱ <span data-zh="約 4 小時" data-en="~4 hrs">約 4 小時</span></span>
           </div>
         </div>
       </div>
-      <div class="spots">
-        <span class="spot-tag">🌲 Snowy Mountains</span>
-        <span class="spot-tag">🏞️ Murray River</span>
-        <span class="spot-tag">🌃 Albury CBD</span>
-      </div>
-      <p class="article-p" data-zh="今天從坎培拉出發，穿越 <strong>Snowy Mountains</strong> 山區，沿途可以欣賞到與海岸截然不同的內陸風景。這段路有些蜿蜒，開起來相當有趣。" data-en="Today you leave Canberra and cut through the <strong>Snowy Mountains</strong> — a completely different landscape from the coast. The road winds nicely through the mountains, making it a genuinely enjoyable drive.">今天穿越 <strong>Snowy Mountains</strong> 山區，與海岸完全不同的內陸風景，蜿蜒山路開起來很有趣。</p>
-      <p class="article-p" data-zh="終點站是位於新南威爾斯與維多利亞州交界的 <strong>Albury</strong>。這是一座安靜的邊境城市，以 <strong>Murray River</strong>（墨累河）聞名。可以在河邊散散步，享受一個輕鬆的夜晚。" data-en="End the day in <strong>Albury</strong>, a quiet border town known for the <strong>Murray River</strong>. Take a walk along the riverbank and enjoy a relaxed evening — Melbourne is just one day away.">終點是邊境城市 <strong>Albury</strong>，以 <strong>Murray River</strong> 聞名。在河邊散散步，享受輕鬆的夜晚。</p>
-      <div class="tip-box" data-zh="💡 小提醒：進入維多利亞州有農產品檢查站，新鮮水果、蔬菜和蜂蜜等食物不能帶入，建議在州界前先解決掉。" data-en="💡 Tip: There's a quarantine checkpoint at the Victoria border — fresh fruit, vegetables, honey can't be brought in. Finish them off before you cross.">💡 小提醒：進入維多利亞州有農產品檢查站，新鮮水果蔬菜不能帶入，請在州界前先用完。</div>
-      <div class="photo-grid-3">
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
+      <p class="article-p" data-zh="從 Sutton 進坎培拉市區，先到 &lt;strong&gt;澳洲國立美術館&lt;/strong&gt;，館內的 &lt;strong&gt;James Turrell &quot;Within without&quot; Skyspace&lt;/strong&gt; 也在這裡，接著到 &lt;strong&gt;澳大利亞國會&lt;/strong&gt;。" data-en="From Sutton into central Canberra, starting at the &lt;strong&gt;National Gallery of Australia&lt;/strong&gt; — home to James Turrell&#x27;s &lt;strong&gt;&quot;Within without&quot; Skyspace&lt;/strong&gt; — then &lt;strong&gt;Parliament House&lt;/strong&gt;.">從 Sutton 進坎培拉市區，先到 <strong>澳洲國立美術館</strong>，館內的 <strong>James Turrell "Within without" Skyspace</strong> 也在這裡，接著到 <strong>澳大利亞國會</strong>。</p>
+      <p class="article-p" data-zh="之後往南開，跨進維多利亞州，抵達邊境城市 Wodonga。" data-en="Then drive south across the border into Victoria and the border town of Wodonga.">之後往南開，跨進維多利亞州，抵達邊境城市 Wodonga。</p>
+      <ul class="stop-list">
+        <li data-day="6" data-i="0"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="澳洲國立美術館" data-en="National Gallery of Australia">澳洲國立美術館</div><div class="stop-addr">Parkes Pl E, Parkes ACT 2600</div></div></div><div class="stop-photos"><img src="photos/day6-01.jpg" alt="National Gallery of Australia" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day6-02.jpg" alt="National Gallery of Australia" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day6-03.jpg" alt="National Gallery of Australia" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day6-04.jpg" alt="National Gallery of Australia" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="6" data-i="1"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="James Turrell &quot;Within without&quot; Skyspace" data-en="James Turrell &quot;Within without&quot; Skyspace">James Turrell "Within without" Skyspace</div><div class="stop-addr">National Gallery of Australia, Parkes ACT 2600</div></div></div><div class="stop-photos"><img src="photos/day6-05.jpg" alt="James Turrell &quot;Within without&quot; Skyspace" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day6-06.jpg" alt="James Turrell &quot;Within without&quot; Skyspace" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="6" data-i="2"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="澳大利亞國會" data-en="Parliament House">澳大利亞國會</div><div class="stop-addr">Parliament Dr, Canberra ACT 2600</div></div></div><div class="stop-photos"><img src="photos/day6-07.jpg" alt="Parliament House" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day6-08.jpg" alt="Parliament House" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day6-09.jpg" alt="Parliament House" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+        <li data-day="6" data-i="3"><div class="stop-row"><span class="stop-ic">🛏️</span><div><div class="stop-name" data-zh="住宿：Twin City Motor" data-en="Stay: Twin City Motor">住宿：Twin City Motor</div><div class="stop-addr">166 Melbourne Rd, Wodonga VIC 3690</div></div></div></li>
+      </ul>
+      <div class="cost-box">
+        <span data-zh="住宿 AU$50.67" data-en="Stay AU$50.67">住宿 AU$50.67</span>
+        <span data-zh="加油 AU$27" data-en="Fuel AU$27">加油 AU$27</span>
       </div>
     </div>
 
@@ -394,43 +419,55 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
       <div class="day-header">
         <div class="day-num" id="badge-7"><span class="day-num-label">DAY</span><span class="day-num-val">7</span></div>
         <div class="day-header-info">
-          <p class="day-route" data-zh="Albury → Melbourne" data-en="Albury → Melbourne">Albury → Melbourne</p>
+          <p class="day-route" data-zh="沃東加 → 墨爾本" data-en="Wodonga → Melbourne">沃東加 → 墨爾本</p>
           <div class="day-meta">
+            <span class="day-meta-item">📅 10/30</span>
             <span class="day-meta-item">🚗 <span data-zh="約 320 公里" data-en="~320 km">約 320 公里</span></span>
-            <span class="day-meta-item">⏱ <span data-zh="約 3 小時" data-en="~3 hrs">約 3 小時</span></span>
+            <span class="day-meta-item">⏱ <span data-zh="約 3.5 小時" data-en="~3.5 hrs">約 3.5 小時</span></span>
           </div>
         </div>
       </div>
-      <div class="spots">
-        <span class="spot-tag">☕ Lygon Street</span>
-        <span class="spot-tag">🎨 Federation Square</span>
-        <span class="spot-tag">🏙️ Southbank</span>
+      <p class="article-p" data-zh="旅程最後一天，從 Wodonga 沿 Hume Freeway 往南，抵達墨爾本，為這趟 7 天公路旅遊畫下句點。" data-en="The final day: drive south from Wodonga on the Hume Freeway into Melbourne, closing out the 7-day road trip.">旅程最後一天，從 Wodonga 沿 Hume Freeway 往南，抵達墨爾本，為這趟 7 天公路旅遊畫下句點。</p>
+      <ul class="stop-list">
+        <li data-day="7" data-i="0"><div class="stop-row"><span class="stop-ic">📍</span><div><div class="stop-name" data-zh="墨爾本" data-en="Melbourne">墨爾本</div></div></div><div class="stop-photos"><img src="photos/day7-01.jpg" alt="Melbourne" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day7-02.jpg" alt="Melbourne" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"><img src="photos/day7-03.jpg" alt="Melbourne" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo-slot'}))"></div></li>
+      </ul>
+      <div class="cost-box">
+        <span data-zh="加油 AU$30" data-en="Fuel AU$30">加油 AU$30</span>
       </div>
-      <p class="article-p" data-zh="旅程的最後一天，從 Albury 出發，沿著 Hume Highway 往南，約 3 小時後抵達 <strong>墨爾本</strong>。墨爾本是澳洲第二大城市，以其多元文化、咖啡文化和藝術氛圍聞名。" data-en="The final day. Drive south from Albury on the Hume Highway and arrive in <strong>Melbourne</strong> around 3 hours later. Australia's second-largest city — multicultural, coffee-obsessed, with a thriving arts scene.">旅程最後一天，沿 Hume Highway 南下，約 3 小時後抵達 <strong>墨爾本</strong>。</p>
-      <p class="article-p" data-zh="抵達後推薦先到 <strong>Federation Square</strong> 感受一下墨爾本的城市氛圍，然後沿著 Yarra River 散步到 <strong>Southbank</strong>。晚上可以到 <strong>Lygon Street</strong> 吃義大利料理，為這趟公路旅遊畫上完美句點。" data-en="Start at <strong>Federation Square</strong> to get a feel for the city, then walk along the Yarra River to <strong>Southbank</strong>. For dinner, head to <strong>Lygon Street</strong> for Italian food — a perfect way to close out the whole trip.">到 <strong>Federation Square</strong> 感受墨爾本氛圍，沿 Yarra River 走到 <strong>Southbank</strong>。晚上到 <strong>Lygon Street</strong> 吃義大利料理，完美結束。</p>
-      <div class="tip-box" data-zh="💡 小提醒：墨爾本市區有路面電車（Tram），在 CBD 範圍內搭乘是免費的，非常方便逛市區。" data-en="💡 Tip: Melbourne's trams are free within the CBD zone — perfect for getting around the city centre.">💡 小提醒：墨爾本市區路面電車在 CBD 範圍內免費搭乘，逛市區非常方便。</div>
-      <div class="photo-grid-3">
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
-        <div class="photo-item"><div class="photo-slot"></div></div>
-      </div>
-      <div class="article-footer"><p>Jackey · 2026 · Brisbane → Melbourne</p></div>
+      <div class="article-footer"><p>Jackey · 2026 · Caboolture → Melbourne</p></div>
+    </div>
+
+    <hr class="day-divider">
+
+    <!-- SUMMARY -->
+    <div class="cost-summary" id="cost-summary">
+      <h3 data-zh="總整理" data-en="Trip Summary">總整理</h3>
+      <p class="summary-meta" data-zh="2026.10.24 – 10.30 · 卡布邱 → 墨爾本 · 7 天 · 個人金額 (AU$)" data-en="24 – 30 Oct 2026 · Caboolture → Melbourne · 7 days · per person (AU$)">2026.10.24 – 10.30 · 卡布邱 → 墨爾本 · 7 天 · 個人金額 (AU$)</p>
+      <table class="cost-table">
+        <tr><th>Day</th><th data-zh="住宿" data-en="Stay">住宿</th><th data-zh="加油" data-en="Fuel">加油</th><th data-zh="其他" data-en="Other">其他</th><th data-zh="小計" data-en="Subtotal">小計</th></tr>
+        <tr><td>Day 1</td><td>38.48</td><td>20</td><td>—</td><td>58.48</td></tr>
+        <tr><td>Day 2</td><td>47.5</td><td>32.5</td><td>—</td><td>80</td></tr>
+        <tr><td>Day 3</td><td>49.1</td><td>—</td><td>—</td><td>49.1</td></tr>
+        <tr><td>Day 4</td><td>49.1</td><td>—</td><td>51.5</td><td>100.6</td></tr>
+        <tr><td>Day 5</td><td>47</td><td>26</td><td>—</td><td>73</td></tr>
+        <tr><td>Day 6</td><td>50.67</td><td>27</td><td>—</td><td>77.67</td></tr>
+        <tr><td>Day 7</td><td>—</td><td>30</td><td>—</td><td>30</td></tr>
+        <tr><td data-zh="租車" data-en="Car rental">租車</td><td>—</td><td>—</td><td>266.67</td><td>266.67</td></tr>
+        <tr class="total"><td data-zh="總計" data-en="Total">總計</td><td>281.85</td><td>135.5</td><td>318.17</td><td>735.52</td></tr>
+      </table>
     </div>
 
   </div><!-- end days-content -->
   </div><!-- end days-content-wrap -->
 
-  <!-- RIGHT: sticky map -->
   <div class="map-col">
     <div id="leaflet-map"></div>
-
-    <!-- Day info panel below map -->
     <div class="map-day-info" id="mapDayInfo">
       <div class="map-day-badge">
         <div class="map-day-num" id="mapDayNum">1</div>
-        <span class="map-day-route" id="mapDayRoute">Brisbane → Gold Coast</span>
+        <span class="map-day-route" id="mapDayRoute">Caboolture → Coffs Harbour</span>
       </div>
-      <div class="map-day-dist" id="mapDayDist">🚗 ~80 km · ⏱ ~1 hr</div>
+      <div class="map-day-dist" id="mapDayDist">🚗 ~560 km · ⏱ ~6.5 hrs</div>
     </div>
   </div>
 
@@ -446,176 +483,161 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
   </div>
 </footer>
 
+<div class="lightbox" id="lightbox"><span class="lightbox-close">×</span><div id="lbContent"></div></div>
+
 <script>
-// ── City coordinates (lat, lng) ─────────────────────────────
-const CITIES = {
-  brisbane:  [-27.4698, 153.0251],
-  goldcoast: [-28.0167, 153.4000],
-  byronbay:  [-28.6474, 153.6020],
-  sydney:    [-33.8688, 151.2093],
-  canberra:  [-35.2809, 149.1300],
-  albury:    [-36.0737, 146.9135],
-  melbourne: [-37.8136, 144.9631],
-};
+const CITIES = {"cab": [-27.108, 152.95], "coffs": [-30.299, 153.113], "newc": [-33.072, 151.589], "syd": [-33.8795, 151.2175], "canb": [-35.156, 149.254], "wod": [-36.127, 146.88], "melb": [-37.8136, 144.9631]};
+const NAMES = {cab:"Caboolture",coffs:"Coffs Harbour",newc:"Newcastle",syd:"Sydney",canb:"Canberra",wod:"Wodonga",melb:"Melbourne"};
+const CITY_ORDER = ["cab", "coffs", "newc", "syd", "canb", "wod", "melb"];
+const DAY_DATA = [{"day": 1, "frm": "cab", "to": "coffs", "route": "Caboolture → Coffs Harbour", "dist": "🚗 ~560 km · ⏱ ~6.5 hrs", "pts": [[-27.108, 152.95], [-28.179, 153.547], [-28.167, 153.551], [-30.2937, 153.133], [-30.299, 153.113]], "stops": [{"zh": "交界碑", "en": "Border Marker", "lat": -28.179, "lng": 153.547}, {"zh": "危險角", "en": "Point Danger", "lat": -28.167, "lng": 153.551}, {"zh": "大香蕉", "en": "Big Banana", "lat": -30.2937, "lng": 153.133}, {"zh": "住宿：Airbnb", "en": "Stay: Airbnb", "lat": -30.299, "lng": 153.113}]}, {"day": 2, "frm": "coffs", "to": "newc", "route": "Coffs Harbour → Newcastle", "dist": "🚗 ~430 km · ⏱ ~5 hrs", "pts": [[-30.299, 153.113], [-30.278, 153.125], [-30.3, 153.145], [-31.435, 152.918], [-32.9185, 151.799], [-33.072, 151.589]], "stops": [{"zh": "木屐穀倉", "en": "Clog Barn", "lat": -30.278, "lng": 153.125}, {"zh": "Jetty Beach", "en": "Jetty Beach", "lat": -30.3, "lng": 153.145}, {"zh": "Town Beach Breakwall", "en": "Town Beach Breakwall", "lat": -31.435, "lng": 152.918}, {"zh": "Nobbys Lighthouse", "en": "Nobbys Lighthouse", "lat": -32.9185, "lng": 151.799}, {"zh": "住宿：Bay Hotel Motel", "en": "Stay: Bay Hotel Motel", "lat": -33.072, "lng": 151.589}]}, {"day": 3, "frm": "newc", "to": "syd", "route": "Newcastle → Sydney", "dist": "🚗 ~130 km · ⏱ ~2 hrs", "pts": [[-33.072, 151.589], [-33.8795, 151.2175]], "stops": [{"zh": "Luna Park", "en": "Luna Park", "lat": -33.848, "lng": 151.211}, {"zh": "雪梨歌劇院", "en": "Sydney Opera House", "lat": -33.8568, "lng": 151.2153}, {"zh": "City Walk", "en": "City Walk", "lat": -33.8688, "lng": 151.2093}, {"zh": "The Rocks Market", "en": "The Rocks Market", "lat": -33.859, "lng": 151.209}, {"zh": "住宿：Airbnb", "en": "Stay: Airbnb", "lat": -33.8795, "lng": 151.2175}]}, {"day": 4, "frm": "syd", "to": "syd", "route": "Sydney Day 2: Blue Mountains", "dist": "🚗 ~220 km round trip · ⏱ Full day", "pts": [[-33.8795, 151.2175], [-33.732, 150.312], [-33.8795, 151.2175]], "stops": [{"zh": "藍山", "en": "Blue Mountains", "lat": -33.732, "lng": 150.312}, {"zh": "住宿：Airbnb", "en": "Stay: Airbnb", "lat": -33.8795, "lng": 151.2175}]}, {"day": 5, "frm": "syd", "to": "canb", "route": "Sydney Day 3 → Canberra", "dist": "🚗 ~300 km · ⏱ ~3.5 hrs", "pts": [[-33.8795, 151.2175], [-33.873, 151.187], [-33.8688, 151.2174], [-33.871, 151.213], [-33.8888, 151.1873], [-35.156, 149.254]], "stops": [{"zh": "Old Sydney Fish Market", "en": "Old Sydney Fish Market", "lat": -33.873, "lng": 151.187}, {"zh": "Art Gallery of New South Wales", "en": "Art Gallery of New South Wales", "lat": -33.8688, "lng": 151.2174}, {"zh": "聖母主教座堂", "en": "St Mary's Cathedral", "lat": -33.871, "lng": 151.213}, {"zh": "The University of Sydney", "en": "The University of Sydney", "lat": -33.8888, "lng": 151.1873}, {"zh": "住宿：Capital Country Holiday Park", "en": "Stay: Capital Country Holiday Park", "lat": -35.156, "lng": 149.254}]}, {"day": 6, "frm": "canb", "to": "wod", "route": "Canberra → Wodonga", "dist": "🚗 ~350 km · ⏱ ~4 hrs", "pts": [[-35.156, 149.254], [-35.2983, 149.139], [-35.3082, 149.1245], [-36.127, 146.88]], "stops": [{"zh": "澳洲國立美術館", "en": "National Gallery of Australia", "lat": -35.2983, "lng": 149.139}, {"zh": "James Turrell \"Within without\" Skyspace", "en": "James Turrell \"Within without\" Skyspace", "lat": -35.2992, "lng": 149.1402}, {"zh": "澳大利亞國會", "en": "Parliament House", "lat": -35.3082, "lng": 149.1245}, {"zh": "住宿：Twin City Motor", "en": "Stay: Twin City Motor", "lat": -36.127, "lng": 146.88}]}, {"day": 7, "frm": "wod", "to": "melb", "route": "Wodonga → Melbourne", "dist": "🚗 ~320 km · ⏱ ~3.5 hrs", "pts": [[-36.127, 146.88], [-37.8136, 144.9631]], "stops": [{"zh": "墨爾本", "en": "Melbourne", "lat": -37.8136, "lng": 144.9631}]}];
 
-// Day data: which cities are active, the route segment coords, info text
-const DAY_DATA = [
-  { day:1, from:'brisbane',  to:'goldcoast', route:'Brisbane → Gold Coast', dist:'🚗 ~80 km · ⏱ ~1 hr',
-    seg:[ CITIES.brisbane, CITIES.goldcoast ] },
-  { day:2, from:'goldcoast', to:'byronbay',  route:'Gold Coast → Byron Bay', dist:'🚗 ~100 km · ⏱ ~1.5 hrs',
-    seg:[ CITIES.goldcoast, CITIES.byronbay ] },
-  { day:3, from:'byronbay',  to:'sydney',    route:'Byron Bay → Sydney',     dist:'🚗 ~770 km · ⏱ ~8 hrs',
-    seg:[ CITIES.byronbay, [-29.4,153.4],[-30.9,153.0],[-31.9,152.5],[-33.0,151.8], CITIES.sydney ] },
-  { day:4, from:'sydney',    to:'sydney',    route:'Sydney City Day',         dist:'📍 留宿雪梨',
-    seg:null },
-  { day:5, from:'sydney',    to:'canberra',  route:'Sydney → Canberra',       dist:'🚗 ~290 km · ⏱ ~3 hrs',
-    seg:[ CITIES.sydney, [-34.2,150.5],[-34.9,149.8], CITIES.canberra ] },
-  { day:6, from:'canberra',  to:'albury',    route:'Canberra → Albury',       dist:'🚗 ~330 km · ⏱ ~3.5 hrs',
-    seg:[ CITIES.canberra, [-35.5,148.4],[-35.9,147.5], CITIES.albury ] },
-  { day:7, from:'albury',    to:'melbourne', route:'Albury → Melbourne',      dist:'🚗 ~320 km · ⏱ ~3 hrs',
-    seg:[ CITIES.albury, [-36.6,146.0],[-37.0,145.4],[-37.4,145.0], CITIES.melbourne ] },
-];
+const CITY_DAY = { cab:1, coffs:1, newc:2, syd:3, canb:5, wod:6, melb:7 };
+let curLang = localStorage.getItem('jmd-lang') || 'zh';
 
-// ── Leaflet map setup ───────────────────────────────────────
-const map = L.map('leaflet-map', {
-  zoomControl: true,
-  scrollWheelZoom: false,
-  dragging: true,
-  attributionControl: true,
-});
-
-// Esri World Street Map — free, no token needed
+const map = L.map('leaflet-map', { zoomControl:true, scrollWheelZoom:false, dragging:true, attributionControl:true });
 L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
-  attribution: 'Tiles &copy; Esri &mdash; Source: Esri, DeLorme, NAVTEQ, USGS, Intermap, iPC, NRCAN, Esri Japan, METI, Esri China (Hong Kong), Esri (Thailand), TomTom, 2012',
-  maxZoom: 18,
+  attribution:'Tiles &copy; Esri', maxZoom:18,
 }).addTo(map);
+map.fitBounds(L.latLngBounds(Object.values(CITIES)).pad(0.12));
 
-// Fit map to show all cities
-const allLatLngs = Object.values(CITIES);
-const mapBounds = L.latLngBounds(allLatLngs).pad(0.12);
-map.fitBounds(mapBounds);
+const segLayers = {}, stopLayers = {}, markerLayers = {};
+const pinIcon = L.divIcon({ className:'map-pin-wrap', html:'<div class="map-pin"></div>', iconSize:[30,30], iconAnchor:[15,30], popupAnchor:[0,-30] });
+let focusMarker = null;
+const stopName = s => curLang === 'zh' ? s.zh : s.en;
 
-// Store layers per day
-const segLayers = {};   // day → polyline
-const markerLayers = {}; // cityKey → circle marker
-
-// Draw all segments (grey first)
 DAY_DATA.forEach(d => {
-  if (!d.seg) return;
-  segLayers[d.day] = L.polyline(d.seg, {
-    color: '#cbd5e1', weight: 3, opacity: 0.5,
-    dashArray: null
-  }).addTo(map);
+  segLayers[d.day] = L.polyline(d.pts, { color:'#cbd5e1', weight:3, opacity:0.5 }).addTo(map);
+  stopLayers[d.day] = L.layerGroup(d.stops.map((s, i) =>
+    L.circleMarker([s.lat, s.lng], { radius:5, fillColor:'#f59e0b', color:'#fff', weight:2, fillOpacity:1 })
+      .bindTooltip(() => stopName(s), { direction:'top', className:'map-stop-tip' })
+      .on('click', () => focusStop(d.day, i, false))));
 });
 
-// Draw city markers
-const cityOrder = ['brisbane','goldcoast','byronbay','sydney','canberra','albury','melbourne'];
-cityOrder.forEach((key, i) => {
-  const marker = L.circleMarker(CITIES[key], {
-    radius: 7, fillColor: '#fff', color: '#94a3b8',
-    weight: 2, fillOpacity: 1
-  }).addTo(map);
+function fitFull() {
+  map.flyToBounds(L.featureGroup(Object.values(segLayers)).getBounds().pad(0.1), { duration:0.8 });
+}
 
-  const names = {
-    brisbane:'Brisbane', goldcoast:'Gold Coast', byronbay:'Byron Bay',
-    sydney:'Sydney', canberra:'Canberra', albury:'Albury', melbourne:'Melbourne'
-  };
-  const label = L.divIcon({
-    className: 'map-pin-label future',
-    html: names[key],
-    iconAnchor: [-8, 8],
-  });
-  L.marker(CITIES[key], { icon: label, interactive: false }).addTo(map);
-  markerLayers[key] = marker;
+// Real driving routes from the public OSRM server (falls back to the straight line on failure)
+DAY_DATA.forEach(d => {
+  const coords = d.pts.map(p => p[1] + ',' + p[0]).join(';');
+  fetch('https://router.project-osrm.org/route/v1/driving/' + coords + '?overview=full&geometries=geojson')
+    .then(r => r.json())
+    .then(j => {
+      if (!j.routes || !j.routes[0]) return;
+      segLayers[d.day].setLatLngs(j.routes[0].geometry.coordinates.map(c => [c[1], c[0]]));
+      if (lastDay === d.day && !focusMarker) map.flyToBounds(segLayers[d.day].getBounds().pad(0.25), { duration:0.6 });
+      if (lastDay === 8) fitFull();
+    })
+    .catch(() => {});
 });
 
-// ── Update map to match current day ────────────────────────
+CITY_ORDER.forEach(key => {
+  markerLayers[key] = L.circleMarker(CITIES[key], { radius:7, fillColor:'#fff', color:'#94a3b8', weight:2, fillOpacity:1 }).addTo(map);
+  L.marker(CITIES[key], { icon:L.divIcon({ className:'map-pin-label future', html:NAMES[key], iconAnchor:[-8,8] }), interactive:false }).addTo(map);
+});
+
+function clearFocus() {
+  if (focusMarker) { map.removeLayer(focusMarker); focusMarker = null; }
+  document.querySelectorAll('.stop-list li.focus').forEach(li => li.classList.remove('focus'));
+}
+
 let lastDay = 0;
-function updateMap() {
-  const day = getActiveDay();
+function setDay(day, fly = true) {
   if (day === lastDay) return;
   lastDay = day;
+  clearFocus();
+
+  if (day === 8) {  // summary: whole trip
+    DAY_DATA.forEach(d => { segLayers[d.day].setStyle({ color:'#2563eb', weight:4, opacity:0.9, dashArray:null }); map.removeLayer(stopLayers[d.day]); });
+    CITY_ORDER.forEach(k => markerLayers[k].setStyle({ fillColor:'#2563eb', color:'#1d4ed8', weight:3, radius:8 }));
+    if (fly) fitFull();
+    for (let i = 1; i <= 7; i++) { const b = document.getElementById('badge-' + i); if (b) b.classList.remove('active'); }
+    document.getElementById('mapDayNum').textContent = '★';
+    document.getElementById('mapDayRoute').textContent = 'Caboolture → Melbourne';
+    document.getElementById('mapDayDist').textContent = '🗺 Full route · 7 days';
+    return;
+  }
 
   const data = DAY_DATA[day - 1];
-
-  // Update polyline styles
   DAY_DATA.forEach(d => {
-    if (!d.seg || !segLayers[d.day]) return;
-    if (d.day < day) {
-      segLayers[d.day].setStyle({ color:'#93c5fd', weight:3, opacity:0.7, dashArray:null });
-    } else if (d.day === day) {
-      segLayers[d.day].setStyle({ color:'#2563eb', weight:5, opacity:1, dashArray:null });
-    } else {
-      segLayers[d.day].setStyle({ color:'#e2e8f0', weight:2.5, opacity:0.4, dashArray:'6,4' });
-    }
+    if (d.day < day) segLayers[d.day].setStyle({ color:'#93c5fd', weight:3, opacity:0.7, dashArray:null });
+    else if (d.day === day) segLayers[d.day].setStyle({ color:'#2563eb', weight:5, opacity:1, dashArray:null });
+    else segLayers[d.day].setStyle({ color:'#cbd5e1', weight:2.5, opacity:0.5, dashArray:'6,4' });
+    if (d.day === day) stopLayers[d.day].addTo(map); else map.removeLayer(stopLayers[d.day]);
   });
-
-  // Update marker colours
-  cityOrder.forEach((key, i) => {
+  CITY_ORDER.forEach(key => {
     const m = markerLayers[key];
-    const isActive = key === data.from || key === data.to;
-    const cityDay = getCityDay(key);
-    if (isActive) {
-      m.setStyle({ fillColor:'#2563eb', color:'#1d4ed8', weight:3, radius:9 });
-    } else if (cityDay < day) {
-      m.setStyle({ fillColor:'#bfdbfe', color:'#60a5fa', weight:2, radius:7 });
-    } else {
-      m.setStyle({ fillColor:'#fff', color:'#cbd5e1', weight:2, radius:6 });
-    }
+    if (key === data.frm || key === data.to) m.setStyle({ fillColor:'#2563eb', color:'#1d4ed8', weight:3, radius:9 });
+    else if (CITY_DAY[key] < day) m.setStyle({ fillColor:'#bfdbfe', color:'#60a5fa', weight:2, radius:7 });
+    else m.setStyle({ fillColor:'#fff', color:'#cbd5e1', weight:2, radius:6 });
   });
-
-  // Fly map to show active segment
-  if (data.seg) {
-    map.flyToBounds(L.latLngBounds(data.seg).pad(0.25), { duration: 0.8 });
-  } else {
-    // Day 4: zoom into Sydney
-    map.flyTo(CITIES.sydney, 11, { duration: 0.8 });
-  }
-
-  // Badge highlight
-  for (let i = 1; i <= 7; i++) {
-    const b = document.getElementById('badge-' + i);
-    if (b) b.classList.toggle('active', i === day);
-  }
-
-  // Info panel
+  if (fly) map.flyToBounds(segLayers[day].getBounds().pad(0.25), { duration:0.8 });
+  for (let i = 1; i <= 7; i++) { const b = document.getElementById('badge-' + i); if (b) b.classList.toggle('active', i === day); }
   document.getElementById('mapDayNum').textContent = day;
   document.getElementById('mapDayRoute').textContent = data.route;
   document.getElementById('mapDayDist').textContent = data.dist;
 }
 
-function getCityDay(key) {
-  const m = { brisbane:1, goldcoast:1, byronbay:2, sydney:3, canberra:5, albury:6, melbourne:7 };
-  return m[key] || 1;
+function focusStop(day, i, scroll = true) {
+  setDay(day, false);
+  const s = DAY_DATA[day - 1].stops[i];
+  clearFocus();
+  focusMarker = L.marker([s.lat, s.lng], { icon:pinIcon }).addTo(map).bindPopup(() => stopName(s)).openPopup();
+  map.flyTo([s.lat, s.lng], 14, { duration:0.8 });
+  const li = document.querySelector('.stop-list li[data-day="' + day + '"][data-i="' + i + '"]');
+  if (li) li.classList.add('focus');
+  if (scroll && window.innerWidth <= 900) document.getElementById('leaflet-map').scrollIntoView({ behavior:'smooth', block:'center' });
 }
-
-function getActiveDay() {
-  const blocks = document.querySelectorAll('.day-block');
-  let active = 1;
-  blocks.forEach(block => {
-    const rect = block.getBoundingClientRect();
-    if (rect.top <= window.innerHeight * 0.45) {
-      active = parseInt(block.id.replace('day-',''));
+document.querySelectorAll('.stop-list li').forEach(li => {
+  li.addEventListener('click', () => {
+    const day = parseInt(li.dataset.day);
+    if (li.classList.contains('focus')) {      // second click: collapse photos, back to the day's route
+      clearFocus();
+      map.flyToBounds(segLayers[day].getBounds().pad(0.25), { duration:0.8 });
+    } else {
+      focusStop(day, parseInt(li.dataset.i));
     }
   });
+});
+
+// Photo lightbox
+const lightbox = document.getElementById('lightbox'), lbContent = document.getElementById('lbContent');
+document.querySelectorAll('.stop-photos').forEach(box => {
+  box.addEventListener('click', e => {
+    e.stopPropagation();
+    const el = e.target.closest('.stop-photos > *');
+    if (!el) return;
+    lbContent.innerHTML = '';
+    if (el.tagName === 'IMG') { const im = document.createElement('img'); im.src = el.src; im.alt = el.alt; lbContent.appendChild(im); }
+    else { const d = document.createElement('div'); d.className = 'lb-empty'; lbContent.appendChild(d); }
+    lightbox.classList.add('open');
+  });
+});
+lightbox.addEventListener('click', () => lightbox.classList.remove('open'));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') lightbox.classList.remove('open'); });
+
+function getActiveDay() {
+  let active = 1;
+  document.querySelectorAll('.day-block').forEach(block => {
+    if (block.getBoundingClientRect().top <= window.innerHeight * 0.45) active = parseInt(block.id.replace('day-',''));
+  });
+  const sum = document.getElementById('cost-summary');
+  if (sum && sum.getBoundingClientRect().top <= window.innerHeight * 0.6) active = 8;
   return active;
 }
 
-// ── Progress bar + back to top + scroll ────────────────────
 const progressFill = document.getElementById('progressFill');
 window.addEventListener('scroll', () => {
   const scrollTop = window.scrollY;
   const docHeight = document.documentElement.scrollHeight - window.innerHeight;
   progressFill.style.width = (scrollTop / docHeight * 100) + '%';
   document.getElementById('backToTop').classList.toggle('visible', scrollTop > 400);
-  updateMap();
+  setDay(getActiveDay());
 });
+setDay(getActiveDay());
 
-// init
-updateMap();
-
-// ── Language toggle ─────────────────────────────────────────
 function setLang(lang, save = true) {
+  curLang = lang;
   document.querySelectorAll('[data-zh]').forEach(el => {
     el.innerHTML = lang === 'zh' ? el.getAttribute('data-zh') : el.getAttribute('data-en');
   });
@@ -625,8 +647,7 @@ function setLang(lang, save = true) {
   });
   if (save) localStorage.setItem('jmd-lang', lang);
 }
-const savedLang = localStorage.getItem('jmd-lang') || 'zh';
-setLang(savedLang, false);
+setLang(curLang, false);
 </script>
 </body>
 </html>
