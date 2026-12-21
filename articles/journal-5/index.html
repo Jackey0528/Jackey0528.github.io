@@ -190,6 +190,13 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
 .cost-table th{font-size:0.68rem;color:var(--ink-light);font-weight:500;}
 .cost-table td:nth-child(n+2),.cost-table th:nth-child(n+2){text-align:right;white-space:nowrap;}
 .cost-table tr.total td{font-weight:900;border-bottom:none;color:var(--ink);}
+/* HERO centred like other articles */
+.hero-wrap::after{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0.05) 0%,rgba(0,0,0,0.65) 100%);pointer-events:none;}
+.hero-content{z-index:1;align-items:center;text-align:center;padding:2.5rem 3rem;}
+.hero-eyebrow{justify-content:center;}
+.hero-eyebrow::before{display:none;}
+.hero-sub{max-width:none;}
+.hero-scroll{display:none;}
 .map-stop-tip{font-family:'DM Sans','Noto Sans TC',sans-serif;font-size:11px;font-weight:700;}
 .map-pin-wrap{background:none;border:none;}
 .map-pin{width:26px;height:26px;border-radius:50% 50% 50% 0;background:#ef4444;transform:rotate(-45deg);border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.35);margin:2px 0 0 2px;}
