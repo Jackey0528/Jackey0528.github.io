@@ -211,6 +211,15 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
   #leaflet-map{height:220px;}
   .map-day-info{display:none;}
 }
+/* TOC */
+.toc-wrapper{max-width:1100px;margin:0 auto;padding:0 1.5rem 2.5rem;}
+.toc-block{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.2rem 0;}
+.toc-label{font-size:0.65rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-light);margin-bottom:0.8rem;}
+.toc-list{list-style:none;display:flex;flex-direction:column;}
+.toc-list li a{display:block;font-size:0.88rem;color:var(--ink-mid);text-decoration:none;padding:0.35rem 0;transition:color 0.2s;}
+.toc-list li a:hover{color:var(--ink);}
+.day-block,.cost-summary{scroll-margin-top:90px;}
+@media(max-width:900px){.day-block,.cost-summary{scroll-margin-top:300px;}}
 .map-stop-tip{font-family:'DM Sans','Noto Sans TC',sans-serif;font-size:11px;font-weight:700;}
 .map-pin-wrap{background:none;border:none;}
 .map-pin{width:26px;height:26px;border-radius:50% 50% 50% 0;background:#ef4444;transform:rotate(-45deg);border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,0.35);margin:2px 0 0 2px;}
@@ -244,6 +253,22 @@ footer p{font-size:0.72rem;color:var(--ink-light);}
 
 <div class="overview">
   <p class="overview-text" data-zh="7天、30多小時、2110公里、無數個大小城鎮" data-en="7 days, 30+ hours, 2,110 km, countless towns big and small">7天、30多小時、2110公里、無數個大小城鎮</p>
+</div>
+
+<div class="toc-wrapper">
+  <div class="toc-block">
+    <p class="toc-label" data-zh="目錄" data-en="Contents">目錄</p>
+    <ol class="toc-list">
+      <li><a href="#day-1" data-zh="Day 1｜Caboolture → Coffs Harbour" data-en="Day 1｜Caboolture → Coffs Harbour">Day 1｜Caboolture → Coffs Harbour</a></li>
+      <li><a href="#day-2" data-zh="Day 2｜Coffs Harbour → Newcastle" data-en="Day 2｜Coffs Harbour → Newcastle">Day 2｜Coffs Harbour → Newcastle</a></li>
+      <li><a href="#day-3" data-zh="Day 3｜Newcastle → Sydney" data-en="Day 3｜Newcastle → Sydney">Day 3｜Newcastle → Sydney</a></li>
+      <li><a href="#day-4" data-zh="Day 4｜Sydney Day 2：Blue Mountains" data-en="Day 4｜Sydney Day 2: Blue Mountains">Day 4｜Sydney Day 2：Blue Mountains</a></li>
+      <li><a href="#day-5" data-zh="Day 5｜Sydney Day 3 → Canberra" data-en="Day 5｜Sydney Day 3 → Canberra">Day 5｜Sydney Day 3 → Canberra</a></li>
+      <li><a href="#day-6" data-zh="Day 6｜Canberra → Wodonga" data-en="Day 6｜Canberra → Wodonga">Day 6｜Canberra → Wodonga</a></li>
+      <li><a href="#day-7" data-zh="Day 7｜Wodonga → Melbourne" data-en="Day 7｜Wodonga → Melbourne">Day 7｜Wodonga → Melbourne</a></li>
+      <li><a href="#cost-summary" data-zh="總整理" data-en="Trip Summary">總整理</a></li>
+    </ol>
+  </div>
 </div>
 
 <div class="trip-layout">
